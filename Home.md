@@ -3,9 +3,9 @@
 
 <p>The Nim Game is outlined as follows:-
 
-_“A certain number of piles is given in which each pile holds some numbers of stones. In each turn, a player can select only one pile and remove any number of stones (at least one) from that pile. The player who cannot move is considered to lose the game that is, one who take the last stone is the winner. ”_
+_****“A certain number of piles is given in which each pile holds some numbers of stones. In each turn, a player can select only one pile and remove any number of stones (at least one) from that pile. The player who cannot move is considered to lose the game that is, one who take the last stone is the winner. ”****_
 
-Let's consider that there are two players- A and B, and originally there are three stacks of coins initially having 3, 4, 5 coins in each of them as shown below.Assume that first move is made by A. The below figure illustrates the whole game play.
+Let's consider that there are two players- A and B, and originally there are three stacks of coins initially having 3, 4, 5 coins in each of them as shown below. Assume that first move is made by A. The below figure illustrates the whole game play.
 
 
 ![one](https://user-images.githubusercontent.com/80656121/114065160-fada9c00-98b7-11eb-89a1-457d011f8fe3.PNG)
@@ -38,6 +38,6 @@ Let's consider that there are two players- A and B, and originally there are thr
 
 <p>In fact, we can forecast the winner of the game before even playing the game !!!
 
-<p>**Nim-Total**: The cumulative XOR value of the number of stones in each piles/heaps at any point of the game is called Nim-Total at that point.
+<p>** Nim-Total **: The cumulative XOR value of the number of stones in each piles/heaps at any point of the game is called Nim-Total at that point.
 
 _“If both A and B play optimally, then the player starting first is guaranteed to win if the Nim-Total at the beginning of the game is non-zero. Otherwise, if the Nim-Total evaluates to zero, then player A will lose definitely.”_
