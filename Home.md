@@ -8,7 +8,7 @@ _“A certain number of piles is given in which each pile holds some numbers of 
 Let's consider that there are two players- A and B, and originally there are three stacks of coins initially having 3, 4, 5 coins in each of them as shown below.Assume that first move is made by A. The below figure illustrates the whole game play.
 
 
-Wiki_Nim_Game_start_with_A
+![https://media.geeksforgeeks.org/wp-content/uploads/tower.png](Wiki_Nim_Game_start_with_A)
 Given,  A made the first move; A Won the match.
 
 Was A having a strong hold in this game ? or  was the player having some edge over B by starting first ?
