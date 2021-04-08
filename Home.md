@@ -8,14 +8,14 @@ _“A certain number of piles is given in which each pile holds some numbers of 
 Let's consider that there are two players- A and B, and originally there are three stacks of coins initially having 3, 4, 5 coins in each of them as shown below.Assume that first move is made by A. The below figure illustrates the whole game play.
 
 
-![https://media.geeksforgeeks.org/wp-content/uploads/tower.png](Wiki_Nim_Game_start_with_A)
+![one](https://user-images.githubusercontent.com/80656121/114065160-fada9c00-98b7-11eb-89a1-457d011f8fe3.PNG)
 Given,  A made the first move; A Won the match.
 
 Was A having a strong hold in this game ? or  was the player having some edge over B by starting first ?
 
 Let us see what happens with B starting first instead of  A but with the same configuration of the piles as above.
 
-Wiki_Nim_Game_start_with_B
+![two](https://user-images.githubusercontent.com/80656121/114065261-16de3d80-98b8-11eb-8498-bb29a9018db7.PNG)
 Given,  B made the first move; B Won the match.
 
 By the above diagram, it must be vivid that the game depends on one important factor – Who is the first player?
@@ -25,7 +25,7 @@ Let us play the game again, starting from A , and this time with a different ini
 
 Let us examine will A win again as he/she has started first.
 
-wiki_gameofnim4
+![three](https://user-images.githubusercontent.com/80656121/114065299-22c9ff80-98b8-11eb-8f30-42b7035bf674.PNG)
 Although A made the first move,still he/she lost the Game.
 
 So, the result is crystal clear. that is, A has lost. But how is this possible? We know that this game depends strongly on the first player. Therefore, there must be another factor which dominates the result of this simple yet interesting game. That factor is the initial configuration of the piles. This time the initial configuration was different from the last one.
