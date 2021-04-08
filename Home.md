@@ -1,9 +1,43 @@
 #  **Welcome to the Candy Game :candy:.**
+<p>The Candy Game is a variation of _Staircase Nim problem_. The Staircase Nim problem is a not very well-known variation of classic Nim problem. If you are unaware of what [Nim Game](https://en.wikipedia.org/wiki/Nim) is, I suggest you to first learn about it.
 
-The Candy Game is a variation of _Staircase Nim problem_. The Staircase Nim problem is a not very well-known variation of classic Nim problem. If you are unaware of what [Nim Game](https://en.wikipedia.org/wiki/Nim) is, I suggest you to first learn about it.
+The Nim Game is outlined as follows:-
 
-<p>As described in [GeeksforGeeks](https://www.geeksforgeeks.org/combinatorial-game-theory-set-2-game-nim/), The Game of Nim is described by the following rules-
+_“A certain number of piles is given in which each pile holds some numbers of stones. In each turn, a player can select only one pile and remove any number of stones (at least one) from that pile. The player who cannot move is considered to lose the game that is, one who take the last stone is the winner. ”_
 
-<p>“ Given a number of piles in which each pile contains some numbers of stones/coins. In each turn, a player can choose only one pile and remove any number of stones (at least one) from that pile. The player who cannot move is considered to lose the game (i.e., one who take the last stone is the winner). ”
+Let's consider that there are two players- A and B, and originally there are three stacks of coins initially having 3, 4, 5 coins in each of them as shown below.Assume that first move is made by A. The below figure illustrates the whole game play.
 
-<p>For example, consider that there are two players- A and B, and initially there are three piles of coins initially having 3, 4, 5 coins in each of them as shown below. We assume that first move is made by A. See the below figure for clear understanding of the whole game play.
+
+Wiki_Nim_Game_start_with_A
+Given,  A made the first move; A Won the match.
+
+Was A having a strong hold in this game ? or  was the player having some edge over B by starting first ?
+
+Let us see what happens with B starting first instead of  A but with the same configuration of the piles as above.
+
+Wiki_Nim_Game_start_with_B
+Given,  B made the first move; B Won the match.
+
+By the above diagram, it must be vivid that the game depends on one important factor – Who is the first player?
+
+So does the player who starts the game first  win all the times?
+Let us play the game again, starting from A , and this time with a different initial configuration of piles. The piles have 1, 4, 5 coins initially.
+
+Let us examine will A win again as he/she has started first.
+
+wiki_gameofnim4
+Although A made the first move,still he/she lost the Game.
+
+So, the result is crystal clear. that is, A has lost. But how is this possible? We know that this game depends strongly on the first player. Therefore, there must be another factor which dominates the result of this simple yet interesting game. That factor is the initial configuration of the piles. This time the initial configuration was different from the last one.
+
+
+<p>Thereby, we can sum up that this game depends on two factors-
+* The initial configuration of the piles/heaps.
+* The player who starts first.
+   
+
+<p>In fact, we can forecast the winner of the game before even playing the game !!!
+
+<p>**Nim-Total **: The cumulative XOR value of the number of stones in each piles/heaps at any point of the game is called Nim-Total at that point.
+
+_“If both A and B play optimally, then the player starting first is guaranteed to win if the Nim-Total at the beginning of the game is non-zero. Otherwise, if the Nim-Total evaluates to zero, then player A will lose definitely.”_
